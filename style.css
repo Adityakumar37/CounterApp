@@ -1,0 +1,52 @@
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+h1{
+    color: rgb(228, 224, 224);
+    font-size: 15rem;
+}
+
+.plus{
+    position: absolute;
+    bottom: 50vh;
+    right: 50px;
+    background-color: black;
+}   
+.plusbtn{
+    width: 70px;
+    height: 70px;
+    font-size: 3rem;
+    border-radius: 50%;
+    border:0.2px solid white;
+    background-color: black;
+    color: white;
+
+    cursor: pointer;
+}
+
+.minus{
+    position: absolute;
+    bottom: 50vh;
+    left: 50px;
+    background-color: black;
+}   
+.minusbtn{
+    width: 70px;
+    height: 70px;
+    font-size: 3rem;
+    border-radius: 50%;
+    border:0.2px solid white;
+    background-color: black;
+    color: white;
+
+    cursor: pointer;
+}
+
+.minusbtn:hover,.plusbtn:hover{
+    border:1px solid white;
+    
+}
