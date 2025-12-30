@@ -10,13 +10,13 @@ h1{
     font-size: 15rem;
 }
 
-.plus{
+#plus{
     position: absolute;
     bottom: 50vh;
     right: 50px;
     background-color: black;
 }   
-.plusbtn{
+#plusbtn{
     width: 70px;
     height: 70px;
     font-size: 3rem;
@@ -28,13 +28,13 @@ h1{
     cursor: pointer;
 }
 
-.minus{
+#minus{
     position: absolute;
     bottom: 50vh;
     left: 50px;
     background-color: black;
 }   
-.minusbtn{
+#minusbtn{
     width: 70px;
     height: 70px;
     font-size: 3rem;
@@ -46,7 +46,29 @@ h1{
     cursor: pointer;
 }
 
-.minusbtn:hover,.plusbtn:hover{
+#minusbtn:hover,#plusbtn:hover{
     border:1px solid white;
     
+}
+
+#reset{
+    position: absolute;
+    top: 20px;
+}
+#res{
+    /* width: 70px; */
+    height: 70px;
+    font-size: 3rem;
+    /* border-radius: 50%; */
+    border:0.2px solid white;
+    background-color: black;
+    color: white;
+
+    cursor: pointer;
+
+}
+
+#res:hover{
+    border:1px solid white;
+
 }
